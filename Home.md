@@ -9,7 +9,7 @@
     python -m venv .venv
     source .venv/bin/activate
 
-Now (.venv) terminal should be prefixed with `(.venv)`
+Now the terminal prompt line should be prefixed with `(.venv)`
 
     pip install django-debug-toolbar
     pip install ipython
