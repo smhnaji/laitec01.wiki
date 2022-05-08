@@ -6,4 +6,21 @@
 
     cd laitec01
 
-    
+    python -m venv .venv
+    source .venv/bin/activate
+
+Now (.venv) terminal should be prefixed with `(.venv)`
+
+    pip install django-debug-toolbar
+    pip install ipython
+
+Now setup the project
+
+    cd Firstproject
+    python manage.py runserver &
+
+And the web-server will run
+
+    python manage.py makemigrations
+    python manage.py migrate
+    python manage.py createsuperuser
